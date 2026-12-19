@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   generator: "v0.app",
   keywords: ["marketing estratégico", "agência de marketing", "branding", "performance", "vendas", "crescimento"],
   authors: [{ name: "Sharks Company" }],
+  other: {
+    "facebook-domain-verification": "qe59yw61vf0ad2czuu5kkyt9xl987y",
+  },
   openGraph: {
     title: "Sharks Company | Marketing Estratégico com Foco em Desempenho Real",
     description: "Agência de marketing estratégico que une método, execução e análise para fortalecer marcas.",
